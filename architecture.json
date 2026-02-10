@@ -1,0 +1,67 @@
+{
+  "book_id": "renaissance-northern-naturalist-nature-civilization",
+  "title": "The Listening Earth",
+  "tagline": "At the edge of the great forest, a man and a wolf share a silent compact, but the encroaching hum of civilization threatens to sever the ancient ties that bind all inhabitants of a watched land.",
+  "target_words": 62759,
+  "actual_words": 62759,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Perceived Boundary Between Wild and Tame",
+    "Observation and the Cost of Knowledge",
+    "The Slow Violence of Encroachment",
+    "Ancestral Compacts with the Land"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Grey Thought in the Dawn",
+      "words": 6275
+    },
+    {
+      "ch": 2,
+      "title": "The Silence That Watched",
+      "words": 6275
+    },
+    {
+      "ch": 3,
+      "title": "Inhabitants of a Watched Land",
+      "words": 6275
+    },
+    {
+      "ch": 4,
+      "title": "The Violation of Roots",
+      "words": 6275
+    },
+    {
+      "ch": 5,
+      "title": "The Cold Weight of Salt",
+      "words": 6275
+    },
+    {
+      "ch": 6,
+      "title": "A Net of Sound",
+      "words": 6275
+    },
+    {
+      "ch": 7,
+      "title": "A Man Carved from Stone",
+      "words": 6275
+    },
+    {
+      "ch": 8,
+      "title": "The Hum of Civilization",
+      "words": 6275
+    },
+    {
+      "ch": 9,
+      "title": "A Seam in the World",
+      "words": 6275
+    },
+    {
+      "ch": 10,
+      "title": "The Listening Earth",
+      "words": 6275
+    }
+  ]
+}
